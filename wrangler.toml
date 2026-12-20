@@ -1,6 +1,8 @@
 name = "univanbd-email-worker"
 main = "src/index.js"
-compatibility_date = "2026-12-21"
+# Kept a couple of days behind today (UTC) so a timezone difference can never
+# point it at a future date.
+compatibility_date = "2026-12-19"
 workers_dev = false
 
 # The Worker has no public URL: it is triggered only by the Email Routing rule
