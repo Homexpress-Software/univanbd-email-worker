@@ -1,0 +1,16 @@
+name = "univanbd-email-worker"
+main = "src/index.js"
+compatibility_date = "2026-12-21"
+workers_dev = false
+
+# The Worker has no public URL: it is triggered only by the Email Routing rule
+# for info@univanbd.com (Cloudflare dashboard -> Email Routing -> Routing rules).
+
+[vars]
+# Keep the existing Gmail workflow: every inbound mail is also forwarded here.
+FORWARD_TO = "raxcorpbd@gmail.com"
+# Where the signed copy is posted (the Univan website inbound webhook).
+INBOUND_WEBHOOK_URL = "https://www.univanbd.com/api/webhooks/inbound-email"
+
+# Secrets (set with `npx wrangler secret put ...`, never in this file):
+#   INBOUND_EMAIL_SECRET  same value as the website's INBOUND_EMAIL_SECRET

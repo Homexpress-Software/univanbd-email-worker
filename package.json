@@ -1,0 +1,20 @@
+{
+  "name": "univanbd-email-worker",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Cloudflare Email Routing Worker for Univan Shipping Services Ltd.: forwards info@univanbd.com to Gmail and posts signed copies to the website enquiry inbox.",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "tail": "wrangler tail",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "postal-mime": "^4.2.1"
+  },
+  "devDependencies": {
+    "wrangler": "^4.176.0"
+  }
+}
